@@ -1,0 +1,4 @@
+{
+  "trustedDomains": ["drivego.example"],
+  "multiPartSuffixes": ["com.kz", "co.uk", "org.uk", "com.au", "co.nz"]
+}
